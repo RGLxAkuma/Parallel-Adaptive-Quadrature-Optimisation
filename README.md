@@ -2,7 +2,7 @@
 
 An HPC project exploring the performance of three parallel implementations of adaptive Simpson's quadrature in C. The project investigates task granularity, thread synchronisation, dynamic load balancing and strong scaling on the Cirrus supercomputer.
 
-**Academic context:** MSc High Performance Computing, Threaded Programming coursework (2026), completed under the guidance of Dr Mark Bull.
+**Academic context:** MSc Computer Science, Threaded Programming coursework (2026), completed under the guidance of Dr Mark Bull.
 
 **Technologies:** C, OpenMP, GNU Make, Slurm, Cirrus HPC, Cray CCE and GCC.
 
@@ -10,11 +10,11 @@ An HPC project exploring the performance of three parallel implementations of ad
 
 The supplied numerical algorithm integrates a computationally expensive function over `[0, 10]`, with an interval tolerance of `1e-6`. It compares Simpson's quadrature estimates and recursively subdivides intervals that need further refinement.
 
-| Implementation | Source | Parallelisation strategy |
-|---|---|---|
-| Recursive tasking | `solver1.c` | OpenMP tasks, `taskwait` and a configurable recursion-depth cutoff to limit task creation |
-| Single shared queue | `solver2_Single.c` | Shared LIFO queue, critical regions, an active-work counter and an OpenMP reduction |
-| Work stealing | `solver2.c` | Per-thread queues and locks, stealing from other threads, atomic outstanding-work accounting and an OpenMP reduction |
+| Implementation      | Source             | Parallelisation strategy                                                                                             |
+| ------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------- |
+| Recursive tasking   | `solver1.c`        | OpenMP tasks, `taskwait` and a configurable recursion-depth cutoff to limit task creation                            |
+| Single shared queue | `solver2_Single.c` | Shared LIFO queue, critical regions, an active-work counter and an OpenMP reduction                                  |
+| Work stealing       | `solver2.c`        | Per-thread queues and locks, stealing from other threads, atomic outstanding-work accounting and an OpenMP reduction |
 
 The queue-based solvers use explicit synchronisation to coordinate work distribution and detect global completion. Function evaluation takes place outside queue locks, and the supplied function implementation in `function.c` is preserved.
 
@@ -24,14 +24,14 @@ Strong-scaling experiments were conducted on Cirrus with 1, 2, 4, 6, 12, 24 and 
 
 The following results use the median of three runs from the final logs. Speedup is measured against the one-thread runtime of the same implementation, compiler and cutoff.
 
-| Implementation | Compiler | 1 thread (s) | 36 threads (s) | Speedup |
-|---|---|---:|---:|---:|
-| Recursive tasks (depth 12) | Cray | 18.7727 | 0.5263 | **35.67×** |
-| Recursive tasks (depth 12) | GNU | 21.5076 | 1.0721 | 20.06× |
-| Single shared queue | Cray | 18.8324 | 2.9224 | 6.44× |
-| Single shared queue | GNU | 21.5447 | 4.6622 | 4.62× |
-| Work stealing | Cray | 18.7711 | 0.6549 | 28.66× |
-| Work stealing | GNU | 21.5226 | 0.6462 | **33.31×** |
+| Implementation             | Compiler | 1 thread (s) | 36 threads (s) |    Speedup |
+| -------------------------- | -------- | -----------: | -------------: | ---------: |
+| Recursive tasks (depth 12) | Cray     |      18.7727 |         0.5263 | **35.67×** |
+| Recursive tasks (depth 12) | GNU      |      21.5076 |         1.0721 |     20.06× |
+| Single shared queue        | Cray     |      18.8324 |         2.9224 |      6.44× |
+| Single shared queue        | GNU      |      21.5447 |         4.6622 |      4.62× |
+| Work stealing              | Cray     |      18.7711 |         0.6549 |     28.66× |
+| Work stealing              | GNU      |      21.5226 |         0.6462 | **33.31×** |
 
 - The Cray recursive task implementation achieved approximately **99.1% parallel efficiency** at 36 threads with a cutoff of 12.
 - Depth studies covered cutoffs from 4 to 16 in increments of two. Limiting task creation substantially improved high-thread-count performance compared with the experiments without a cutoff.
@@ -81,4 +81,4 @@ Run jobs that rebuild the same executable sequentially, or use separate build di
 
 ## Acknowledgements
 
-Developed as part of the Threaded Programming coursework for the MSc in High Performance Computing under the guidance of Dr Mark Bull. The original serial quadrature codes and function evaluation routine were supplied with the coursework. The parallel implementations and performance experiments build upon that material.
+Developed as part of the Threaded Programming coursework for the MSc in Computer Science under the guidance of Dr Mark Bull. The original serial quadrature codes and function evaluation routine were supplied with the coursework. The parallel implementations and performance experiments build upon that material.

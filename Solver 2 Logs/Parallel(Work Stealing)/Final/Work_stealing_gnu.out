@@ -1,0 +1,208 @@
+
+Lmod is automatically replacing "cce/19.0.0" with "gcc-native/14.2".
+
+
+Due to MODULEPATH changes, the following have been reloaded:
+  1) cray-libsci/25.03.0     2) cray-mpich/8.1.32
+
+cc -O3 -fopenmp -c solver2.c
+cc -O3 -fopenmp -c function.c
+cc -O3 -fopenmp -o solver2 solver2.o function.o -lm
+Compiler:
+gcc (GCC) 14.2.1 20250110 (Red Hat 14.2.1-9)
+Copyright (C) 2024 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Job ID: 714374
+Allocated CPUs: 288
+==========================================================
+Solver_2 (Work Stealing): Strong Scaling (1 to 36 Threads) with Cray
+==========================================================
+
+
+==========================================================
+--- Running with 1 Threads ---
+==========================================================
+
+BEGIN threads=1 repeat=1
+Work Stealing Method
+Result = -1.699471e-01
+Time(s) = 21.518925
+END threads=1 repeat=1
+==========================================================
+
+BEGIN threads=1 repeat=2
+Work Stealing Method
+Result = -1.699471e-01
+Time(s) = 21.522631
+END threads=1 repeat=2
+==========================================================
+
+BEGIN threads=1 repeat=3
+Work Stealing Method
+Result = -1.699471e-01
+Time(s) = 21.525333
+END threads=1 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 2 Threads ---
+==========================================================
+
+BEGIN threads=2 repeat=1
+Work Stealing Method
+Result = -1.699471e-01
+Time(s) = 10.784158
+END threads=2 repeat=1
+==========================================================
+
+BEGIN threads=2 repeat=2
+Work Stealing Method
+Result = -1.699471e-01
+Time(s) = 10.773292
+END threads=2 repeat=2
+==========================================================
+
+BEGIN threads=2 repeat=3
+Work Stealing Method
+Result = -1.699471e-01
+Time(s) = 10.774167
+END threads=2 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 4 Threads ---
+==========================================================
+
+BEGIN threads=4 repeat=1
+Work Stealing Method
+Result = -1.699471e-01
+Time(s) = 5.422265
+END threads=4 repeat=1
+==========================================================
+
+BEGIN threads=4 repeat=2
+Work Stealing Method
+Result = -1.699471e-01
+Time(s) = 5.397545
+END threads=4 repeat=2
+==========================================================
+
+BEGIN threads=4 repeat=3
+Work Stealing Method
+Result = -1.699471e-01
+Time(s) = 5.411328
+END threads=4 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 6 Threads ---
+==========================================================
+
+BEGIN threads=6 repeat=1
+Work Stealing Method
+Result = -1.699471e-01
+Time(s) = 3.603633
+END threads=6 repeat=1
+==========================================================
+
+BEGIN threads=6 repeat=2
+Work Stealing Method
+Result = -1.699471e-01
+Time(s) = 3.635227
+END threads=6 repeat=2
+==========================================================
+
+BEGIN threads=6 repeat=3
+Work Stealing Method
+Result = -1.699471e-01
+Time(s) = 3.600736
+END threads=6 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 12 Threads ---
+==========================================================
+
+BEGIN threads=12 repeat=1
+Work Stealing Method
+Result = -1.699471e-01
+Time(s) = 1.821175
+END threads=12 repeat=1
+==========================================================
+
+BEGIN threads=12 repeat=2
+Work Stealing Method
+Result = -1.699471e-01
+Time(s) = 1.807123
+END threads=12 repeat=2
+==========================================================
+
+BEGIN threads=12 repeat=3
+Work Stealing Method
+Result = -1.699471e-01
+Time(s) = 1.807015
+END threads=12 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 24 Threads ---
+==========================================================
+
+BEGIN threads=24 repeat=1
+Work Stealing Method
+Result = -1.699471e-01
+Time(s) = 0.933282
+END threads=24 repeat=1
+==========================================================
+
+BEGIN threads=24 repeat=2
+Work Stealing Method
+Result = -1.699471e-01
+Time(s) = 0.925600
+END threads=24 repeat=2
+==========================================================
+
+BEGIN threads=24 repeat=3
+Work Stealing Method
+Result = -1.699471e-01
+Time(s) = 0.934563
+END threads=24 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 36 Threads ---
+==========================================================
+
+BEGIN threads=36 repeat=1
+Work Stealing Method
+Result = -1.699471e-01
+Time(s) = 0.652029
+END threads=36 repeat=1
+==========================================================
+
+BEGIN threads=36 repeat=2
+Work Stealing Method
+Result = -1.699471e-01
+Time(s) = 0.646184
+END threads=36 repeat=2
+==========================================================
+
+BEGIN threads=36 repeat=3
+Work Stealing Method
+Result = -1.699471e-01
+Time(s) = 0.634847
+END threads=36 repeat=3
+==========================================================
+
+
+==========================================================
+
+Evaluation complete.

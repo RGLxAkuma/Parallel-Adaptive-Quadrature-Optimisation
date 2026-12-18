@@ -1,0 +1,97 @@
+cc -O3 -fopenmp -c solver1.c
+cc -O3 -fopenmp -c function.c
+cc -O3 -fopenmp -o solver1 solver1.o function.o -lm
+Compiler:
+Cray clang version 19.0.0  (cc4d36e4ff3377d45f0e6e892b5dacd82009a0ca)
+Target: x86_64-unknown-linux-gnu
+Thread model: posix
+InstalledDir: /opt/cray/pe/cce/19.0.0/cce-clang/x86_64/bin
+Build config: +assertions
+Job ID: 692944
+Allocated CPUs: 288
+==========================================================
+Solver_1 (Recursive): Strong Scaling (1 to 36 Threads) with Cray
+==========================================================
+
+
+==========================================================
+--- Running with 12 Threads ---
+==========================================================
+
+BEGIN depth=12 threads=12 repeat=1
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 1.571998
+END depth=12 threads=12 repeat=1
+==========================================================
+
+BEGIN depth=12 threads=12 repeat=2
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 1.567930
+END depth=12 threads=12 repeat=2
+==========================================================
+
+BEGIN depth=12 threads=12 repeat=3
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 1.569118
+END depth=12 threads=12 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 24 Threads ---
+==========================================================
+
+BEGIN depth=12 threads=24 repeat=1
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 0.786503
+END depth=12 threads=24 repeat=1
+==========================================================
+
+BEGIN depth=12 threads=24 repeat=2
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 0.785579
+END depth=12 threads=24 repeat=2
+==========================================================
+
+BEGIN depth=12 threads=24 repeat=3
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 0.789451
+END depth=12 threads=24 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 36 Threads ---
+==========================================================
+
+BEGIN depth=12 threads=36 repeat=1
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 0.528110
+END depth=12 threads=36 repeat=1
+==========================================================
+
+BEGIN depth=12 threads=36 repeat=2
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 0.525561
+END depth=12 threads=36 repeat=2
+==========================================================
+
+BEGIN depth=12 threads=36 repeat=3
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 0.526363
+END depth=12 threads=36 repeat=3
+==========================================================
+
+
+==========================================================
+
+Evaluation complete.

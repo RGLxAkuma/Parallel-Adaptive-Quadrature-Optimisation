@@ -1,0 +1,187 @@
+
+Lmod is automatically replacing "cce/19.0.0" with "gcc-native/14.2".
+
+
+Due to MODULEPATH changes, the following have been reloaded:
+  1) cray-libsci/25.03.0     2) cray-mpich/8.1.32
+
+cc -O3 -fopenmp -c solver2.c
+cc -O3 -fopenmp -c function.c
+cc -O3 -fopenmp -o solver2 solver2.o function.o -lm
+Compiler:
+gcc (GCC) 14.2.1 20250110 (Red Hat 14.2.1-9)
+Copyright (C) 2024 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Job ID: 693200
+Allocated CPUs: 288
+==========================================================
+Solver_2 (Single Queue): Strong Scaling (1 to 36 Threads) with Cray
+==========================================================
+
+
+==========================================================
+--- Running with 1 Threads ---
+==========================================================
+
+BEGIN threads=1 repeat=1
+Result = -1.699471e-01
+Time(s) = 21.556570
+END threads=1 repeat=1
+==========================================================
+
+BEGIN threads=1 repeat=2
+Result = -1.699471e-01
+Time(s) = 21.549460
+END threads=1 repeat=2
+==========================================================
+
+BEGIN threads=1 repeat=3
+Result = -1.699471e-01
+Time(s) = 21.551002
+END threads=1 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 2 Threads ---
+==========================================================
+
+BEGIN threads=2 repeat=1
+Result = -1.699471e-01
+Time(s) = 10.853789
+END threads=2 repeat=1
+==========================================================
+
+BEGIN threads=2 repeat=2
+Result = -1.699471e-01
+Time(s) = 10.854629
+END threads=2 repeat=2
+==========================================================
+
+BEGIN threads=2 repeat=3
+Result = -1.699471e-01
+Time(s) = 10.855706
+END threads=2 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 4 Threads ---
+==========================================================
+
+BEGIN threads=4 repeat=1
+Result = -1.699471e-01
+Time(s) = 5.490943
+END threads=4 repeat=1
+==========================================================
+
+BEGIN threads=4 repeat=2
+Result = -1.699471e-01
+Time(s) = 5.493224
+END threads=4 repeat=2
+==========================================================
+
+BEGIN threads=4 repeat=3
+Result = -1.699471e-01
+Time(s) = 5.528022
+END threads=4 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 6 Threads ---
+==========================================================
+
+BEGIN threads=6 repeat=1
+Result = -1.699471e-01
+Time(s) = 3.731388
+END threads=6 repeat=1
+==========================================================
+
+BEGIN threads=6 repeat=2
+Result = -1.699471e-01
+Time(s) = 3.720955
+END threads=6 repeat=2
+==========================================================
+
+BEGIN threads=6 repeat=3
+Result = -1.699471e-01
+Time(s) = 3.754540
+END threads=6 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 12 Threads ---
+==========================================================
+
+BEGIN threads=12 repeat=1
+Result = -1.699471e-01
+Time(s) = 2.156553
+END threads=12 repeat=1
+==========================================================
+
+BEGIN threads=12 repeat=2
+Result = -1.699471e-01
+Time(s) = 2.156295
+END threads=12 repeat=2
+==========================================================
+
+BEGIN threads=12 repeat=3
+Result = -1.699471e-01
+Time(s) = 2.163322
+END threads=12 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 24 Threads ---
+==========================================================
+
+BEGIN threads=24 repeat=1
+Result = -1.699471e-01
+Time(s) = 3.253364
+END threads=24 repeat=1
+==========================================================
+
+BEGIN threads=24 repeat=2
+Result = -1.699471e-01
+Time(s) = 3.295990
+END threads=24 repeat=2
+==========================================================
+
+BEGIN threads=24 repeat=3
+Result = -1.699471e-01
+Time(s) = 3.238104
+END threads=24 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 36 Threads ---
+==========================================================
+
+BEGIN threads=36 repeat=1
+Result = -1.699471e-01
+Time(s) = 4.623373
+END threads=36 repeat=1
+==========================================================
+
+BEGIN threads=36 repeat=2
+Result = -1.699471e-01
+Time(s) = 4.706048
+END threads=36 repeat=2
+==========================================================
+
+BEGIN threads=36 repeat=3
+Result = -1.699471e-01
+Time(s) = 4.713118
+END threads=36 repeat=3
+==========================================================
+
+
+==========================================================
+
+Evaluation complete.

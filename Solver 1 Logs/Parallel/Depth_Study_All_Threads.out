@@ -1,0 +1,677 @@
+cc -O3 -fopenmp -c solver1.c
+cc -O3 -fopenmp -c function.c
+cc -O3 -fopenmp -o solver1 solver1.o function.o -lm
+Compiler:
+Cray clang version 19.0.0  (cc4d36e4ff3377d45f0e6e892b5dacd82009a0ca)
+Target: x86_64-unknown-linux-gnu
+Thread model: posix
+InstalledDir: /opt/cray/pe/cce/19.0.0/cce-clang/x86_64/bin
+Build config: +assertions
+Job ID: 692893
+Allocated CPUs: 288
+==========================================================
+Solver_1 (Recursive): Strong Scaling (1 to 36 Threads) with Cray
+==========================================================
+
+
+==========================================================
+--- Running with 4 Threads ---
+==========================================================
+
+BEGIN depth=4 threads=4 repeat=1
+Task depth = 4
+Result = -1.699471e-01
+Time(s) = 5.413036
+END depth=4 threads=4 repeat=1
+==========================================================
+
+BEGIN depth=4 threads=4 repeat=2
+Task depth = 4
+Result = -1.699471e-01
+Time(s) = 5.412684
+END depth=4 threads=4 repeat=2
+==========================================================
+
+BEGIN depth=4 threads=4 repeat=3
+Task depth = 4
+Result = -1.699471e-01
+Time(s) = 5.410379
+END depth=4 threads=4 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 6 Threads ---
+==========================================================
+
+BEGIN depth=4 threads=6 repeat=1
+Task depth = 4
+Result = -1.699471e-01
+Time(s) = 3.340561
+END depth=4 threads=6 repeat=1
+==========================================================
+
+BEGIN depth=4 threads=6 repeat=2
+Task depth = 4
+Result = -1.699471e-01
+Time(s) = 3.606316
+END depth=4 threads=6 repeat=2
+==========================================================
+
+BEGIN depth=4 threads=6 repeat=3
+Task depth = 4
+Result = -1.699471e-01
+Time(s) = 3.934284
+END depth=4 threads=6 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 12 Threads ---
+==========================================================
+
+BEGIN depth=4 threads=12 repeat=1
+Task depth = 4
+Result = -1.699471e-01
+Time(s) = 2.835114
+END depth=4 threads=12 repeat=1
+==========================================================
+
+BEGIN depth=4 threads=12 repeat=2
+Task depth = 4
+Result = -1.699471e-01
+Time(s) = 2.836321
+END depth=4 threads=12 repeat=2
+==========================================================
+
+BEGIN depth=4 threads=12 repeat=3
+Task depth = 4
+Result = -1.699471e-01
+Time(s) = 2.833853
+END depth=4 threads=12 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 24 Threads ---
+==========================================================
+
+BEGIN depth=4 threads=24 repeat=1
+Task depth = 4
+Result = -1.699471e-01
+Time(s) = 2.838511
+END depth=4 threads=24 repeat=1
+==========================================================
+
+BEGIN depth=4 threads=24 repeat=2
+Task depth = 4
+Result = -1.699471e-01
+Time(s) = 2.838231
+END depth=4 threads=24 repeat=2
+==========================================================
+
+BEGIN depth=4 threads=24 repeat=3
+Task depth = 4
+Result = -1.699471e-01
+Time(s) = 2.837271
+END depth=4 threads=24 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 36 Threads ---
+==========================================================
+
+BEGIN depth=4 threads=36 repeat=1
+Task depth = 4
+Result = -1.699471e-01
+Time(s) = 2.838137
+END depth=4 threads=36 repeat=1
+==========================================================
+
+BEGIN depth=4 threads=36 repeat=2
+Task depth = 4
+Result = -1.699471e-01
+Time(s) = 2.838409
+END depth=4 threads=36 repeat=2
+==========================================================
+
+BEGIN depth=4 threads=36 repeat=3
+Task depth = 4
+Result = -1.699471e-01
+Time(s) = 2.839452
+END depth=4 threads=36 repeat=3
+==========================================================
+
+
+==========================================================
+
+==========================================================
+--- Running with 4 Threads ---
+==========================================================
+
+BEGIN depth=6 threads=4 repeat=1
+Task depth = 6
+Result = -1.699471e-01
+Time(s) = 5.036464
+END depth=6 threads=4 repeat=1
+==========================================================
+
+BEGIN depth=6 threads=4 repeat=2
+Task depth = 6
+Result = -1.699471e-01
+Time(s) = 5.038268
+END depth=6 threads=4 repeat=2
+==========================================================
+
+BEGIN depth=6 threads=4 repeat=3
+Task depth = 6
+Result = -1.699471e-01
+Time(s) = 5.039094
+END depth=6 threads=4 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 6 Threads ---
+==========================================================
+
+BEGIN depth=6 threads=6 repeat=1
+Task depth = 6
+Result = -1.699471e-01
+Time(s) = 3.173836
+END depth=6 threads=6 repeat=1
+==========================================================
+
+BEGIN depth=6 threads=6 repeat=2
+Task depth = 6
+Result = -1.699471e-01
+Time(s) = 3.295448
+END depth=6 threads=6 repeat=2
+==========================================================
+
+BEGIN depth=6 threads=6 repeat=3
+Task depth = 6
+Result = -1.699471e-01
+Time(s) = 3.286187
+END depth=6 threads=6 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 12 Threads ---
+==========================================================
+
+BEGIN depth=6 threads=12 repeat=1
+Task depth = 6
+Result = -1.699471e-01
+Time(s) = 1.754786
+END depth=6 threads=12 repeat=1
+==========================================================
+
+BEGIN depth=6 threads=12 repeat=2
+Task depth = 6
+Result = -1.699471e-01
+Time(s) = 1.906607
+END depth=6 threads=12 repeat=2
+==========================================================
+
+BEGIN depth=6 threads=12 repeat=3
+Task depth = 6
+Result = -1.699471e-01
+Time(s) = 1.683418
+END depth=6 threads=12 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 24 Threads ---
+==========================================================
+
+BEGIN depth=6 threads=24 repeat=1
+Task depth = 6
+Result = -1.699471e-01
+Time(s) = 1.059713
+END depth=6 threads=24 repeat=1
+==========================================================
+
+BEGIN depth=6 threads=24 repeat=2
+Task depth = 6
+Result = -1.699471e-01
+Time(s) = 1.069290
+END depth=6 threads=24 repeat=2
+==========================================================
+
+BEGIN depth=6 threads=24 repeat=3
+Task depth = 6
+Result = -1.699471e-01
+Time(s) = 1.064137
+END depth=6 threads=24 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 36 Threads ---
+==========================================================
+
+BEGIN depth=6 threads=36 repeat=1
+Task depth = 6
+Result = -1.699471e-01
+Time(s) = 0.822027
+END depth=6 threads=36 repeat=1
+==========================================================
+
+BEGIN depth=6 threads=36 repeat=2
+Task depth = 6
+Result = -1.699471e-01
+Time(s) = 0.752645
+END depth=6 threads=36 repeat=2
+==========================================================
+
+BEGIN depth=6 threads=36 repeat=3
+Task depth = 6
+Result = -1.699471e-01
+Time(s) = 0.812834
+END depth=6 threads=36 repeat=3
+==========================================================
+
+
+==========================================================
+
+==========================================================
+--- Running with 4 Threads ---
+==========================================================
+
+BEGIN depth=8 threads=4 repeat=1
+Task depth = 8
+Result = -1.699471e-01
+Time(s) = 4.737659
+END depth=8 threads=4 repeat=1
+==========================================================
+
+BEGIN depth=8 threads=4 repeat=2
+Task depth = 8
+Result = -1.699471e-01
+Time(s) = 4.738407
+END depth=8 threads=4 repeat=2
+==========================================================
+
+BEGIN depth=8 threads=4 repeat=3
+Task depth = 8
+Result = -1.699471e-01
+Time(s) = 4.732511
+END depth=8 threads=4 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 6 Threads ---
+==========================================================
+
+BEGIN depth=8 threads=6 repeat=1
+Task depth = 8
+Result = -1.699471e-01
+Time(s) = 3.132041
+END depth=8 threads=6 repeat=1
+==========================================================
+
+BEGIN depth=8 threads=6 repeat=2
+Task depth = 8
+Result = -1.699471e-01
+Time(s) = 3.152825
+END depth=8 threads=6 repeat=2
+==========================================================
+
+BEGIN depth=8 threads=6 repeat=3
+Task depth = 8
+Result = -1.699471e-01
+Time(s) = 3.130547
+END depth=8 threads=6 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 12 Threads ---
+==========================================================
+
+BEGIN depth=8 threads=12 repeat=1
+Task depth = 8
+Result = -1.699471e-01
+Time(s) = 1.569269
+END depth=8 threads=12 repeat=1
+==========================================================
+
+BEGIN depth=8 threads=12 repeat=2
+Task depth = 8
+Result = -1.699471e-01
+Time(s) = 1.598534
+END depth=8 threads=12 repeat=2
+==========================================================
+
+BEGIN depth=8 threads=12 repeat=3
+Task depth = 8
+Result = -1.699471e-01
+Time(s) = 1.578382
+END depth=8 threads=12 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 24 Threads ---
+==========================================================
+
+BEGIN depth=8 threads=24 repeat=1
+Task depth = 8
+Result = -1.699471e-01
+Time(s) = 0.848501
+END depth=8 threads=24 repeat=1
+==========================================================
+
+BEGIN depth=8 threads=24 repeat=2
+Task depth = 8
+Result = -1.699471e-01
+Time(s) = 0.851366
+END depth=8 threads=24 repeat=2
+==========================================================
+
+BEGIN depth=8 threads=24 repeat=3
+Task depth = 8
+Result = -1.699471e-01
+Time(s) = 0.873435
+END depth=8 threads=24 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 36 Threads ---
+==========================================================
+
+BEGIN depth=8 threads=36 repeat=1
+Task depth = 8
+Result = -1.699471e-01
+Time(s) = 0.552746
+END depth=8 threads=36 repeat=1
+==========================================================
+
+BEGIN depth=8 threads=36 repeat=2
+Task depth = 8
+Result = -1.699471e-01
+Time(s) = 0.579319
+END depth=8 threads=36 repeat=2
+==========================================================
+
+BEGIN depth=8 threads=36 repeat=3
+Task depth = 8
+Result = -1.699471e-01
+Time(s) = 0.581354
+END depth=8 threads=36 repeat=3
+==========================================================
+
+
+==========================================================
+
+==========================================================
+--- Running with 4 Threads ---
+==========================================================
+
+BEGIN depth=10 threads=4 repeat=1
+Task depth = 10
+Result = -1.699471e-01
+Time(s) = 4.698619
+END depth=10 threads=4 repeat=1
+==========================================================
+
+BEGIN depth=10 threads=4 repeat=2
+Task depth = 10
+Result = -1.699471e-01
+Time(s) = 4.702409
+END depth=10 threads=4 repeat=2
+==========================================================
+
+BEGIN depth=10 threads=4 repeat=3
+Task depth = 10
+Result = -1.699471e-01
+Time(s) = 4.705910
+END depth=10 threads=4 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 6 Threads ---
+==========================================================
+
+BEGIN depth=10 threads=6 repeat=1
+Task depth = 10
+Result = -1.699471e-01
+Time(s) = 3.141390
+END depth=10 threads=6 repeat=1
+==========================================================
+
+BEGIN depth=10 threads=6 repeat=2
+Task depth = 10
+Result = -1.699471e-01
+Time(s) = 3.137078
+END depth=10 threads=6 repeat=2
+==========================================================
+
+BEGIN depth=10 threads=6 repeat=3
+Task depth = 10
+Result = -1.699471e-01
+Time(s) = 3.138422
+END depth=10 threads=6 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 12 Threads ---
+==========================================================
+
+BEGIN depth=10 threads=12 repeat=1
+Task depth = 10
+Result = -1.699471e-01
+Time(s) = 1.567066
+END depth=10 threads=12 repeat=1
+==========================================================
+
+BEGIN depth=10 threads=12 repeat=2
+Task depth = 10
+Result = -1.699471e-01
+Time(s) = 1.568125
+END depth=10 threads=12 repeat=2
+==========================================================
+
+BEGIN depth=10 threads=12 repeat=3
+Task depth = 10
+Result = -1.699471e-01
+Time(s) = 1.570136
+END depth=10 threads=12 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 24 Threads ---
+==========================================================
+
+BEGIN depth=10 threads=24 repeat=1
+Task depth = 10
+Result = -1.699471e-01
+Time(s) = 0.785387
+END depth=10 threads=24 repeat=1
+==========================================================
+
+BEGIN depth=10 threads=24 repeat=2
+Task depth = 10
+Result = -1.699471e-01
+Time(s) = 0.799341
+END depth=10 threads=24 repeat=2
+==========================================================
+
+BEGIN depth=10 threads=24 repeat=3
+Task depth = 10
+Result = -1.699471e-01
+Time(s) = 0.799303
+END depth=10 threads=24 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 36 Threads ---
+==========================================================
+
+BEGIN depth=10 threads=36 repeat=1
+Task depth = 10
+Result = -1.699471e-01
+Time(s) = 0.532808
+END depth=10 threads=36 repeat=1
+==========================================================
+
+BEGIN depth=10 threads=36 repeat=2
+Task depth = 10
+Result = -1.699471e-01
+Time(s) = 0.541147
+END depth=10 threads=36 repeat=2
+==========================================================
+
+BEGIN depth=10 threads=36 repeat=3
+Task depth = 10
+Result = -1.699471e-01
+Time(s) = 0.533134
+END depth=10 threads=36 repeat=3
+==========================================================
+
+
+==========================================================
+
+==========================================================
+--- Running with 4 Threads ---
+==========================================================
+
+BEGIN depth=12 threads=4 repeat=1
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 4.697415
+END depth=12 threads=4 repeat=1
+==========================================================
+
+BEGIN depth=12 threads=4 repeat=2
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 4.700666
+END depth=12 threads=4 repeat=2
+==========================================================
+
+BEGIN depth=12 threads=4 repeat=3
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 4.696322
+END depth=12 threads=4 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 6 Threads ---
+==========================================================
+
+BEGIN depth=12 threads=6 repeat=1
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 3.132968
+END depth=12 threads=6 repeat=1
+==========================================================
+
+BEGIN depth=12 threads=6 repeat=2
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 3.133311
+END depth=12 threads=6 repeat=2
+==========================================================
+
+BEGIN depth=12 threads=6 repeat=3
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 3.132766
+END depth=12 threads=6 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 12 Threads ---
+==========================================================
+
+BEGIN depth=12 threads=12 repeat=1
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 1.567529
+END depth=12 threads=12 repeat=1
+==========================================================
+
+BEGIN depth=12 threads=12 repeat=2
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 1.568391
+END depth=12 threads=12 repeat=2
+==========================================================
+
+BEGIN depth=12 threads=12 repeat=3
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 1.569962
+END depth=12 threads=12 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 24 Threads ---
+==========================================================
+
+BEGIN depth=12 threads=24 repeat=1
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 0.786793
+END depth=12 threads=24 repeat=1
+==========================================================
+
+BEGIN depth=12 threads=24 repeat=2
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 0.786650
+END depth=12 threads=24 repeat=2
+==========================================================
+
+BEGIN depth=12 threads=24 repeat=3
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 0.787447
+END depth=12 threads=24 repeat=3
+==========================================================
+
+
+==========================================================
+--- Running with 36 Threads ---
+==========================================================
+
+BEGIN depth=12 threads=36 repeat=1
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 0.526059
+END depth=12 threads=36 repeat=1
+==========================================================
+
+BEGIN depth=12 threads=36 repeat=2
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 0.524783
+END depth=12 threads=36 repeat=2
+==========================================================
+
+BEGIN depth=12 threads=36 repeat=3
+Task depth = 12
+Result = -1.699471e-01
+Time(s) = 0.524967
+END depth=12 threads=36 repeat=3
+==========================================================
+
+
+==========================================================
+
+Evaluation complete.
